@@ -19,7 +19,7 @@
     "express-ws": "^5.0.2",
     "javascript-obfuscator": "^2.18.1",
     "js-yaml": "^4.1.0",
-    "mysql2": "^2.2.5",
+    "mysql2": "^3.16.0",
     "node-fetch": "^2.6.7",
     "nodemailer": "^6.7.2"
   },
